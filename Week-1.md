@@ -1,1 +1,0 @@
-This is the first week report of BTP status
