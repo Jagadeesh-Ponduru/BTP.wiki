@@ -13,7 +13,7 @@
 ####I will be focusing on these below things.####
     
     * _Identifying_ research problems
-    * Identifying product based problems(_Which can lead to a good product as well._)
+    *  Identifying product based problems(_Which can lead to a good product as well._)
 ##Difficulties still blocking me##
      
 
