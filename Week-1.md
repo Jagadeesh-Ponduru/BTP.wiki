@@ -14,7 +14,13 @@
 * Identifying research problems.(**long-term goal as well**)
 * Identifying product based problems.(**Which can lead to a good product**)
 
-##Difficulties still blocking me##
+###Difficulties still blocking me###
+* Whether this thing is **feasible** or not.
+* Whether this thing is **desirable** or not.
+
+Sir,you can give us the feedback [here](https://github.com/Jagadeesh-Ponduru/BTP/wiki/Week-1/feedback/)
+
+
      
 
 
