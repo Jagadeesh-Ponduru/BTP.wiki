@@ -18,7 +18,7 @@
 * Whether this thing is **feasible** or not.
 * Whether this thing is **desirable** or not.
 
-Sir,you can give us the feedback [here](https://github.com/Jagadeesh-Ponduru/BTP/wiki/Feedback/)
+Sir,you can give us the feedback or suggest any advice [here].(https://github.com/Jagadeesh-Ponduru/BTP/wiki/Feedback/)
 
 
      
