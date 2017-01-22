@@ -12,7 +12,7 @@
 ##Next week goals##
 ####I will be focusing on these below things.####
     
-    * Identifying research problems(_I m keeping_I am keeping this as a long term goal as well_
+    * Identifying research problems_keeping_
     * Identifying product based problems(_Which can lead to a good product as well._)
 ##Difficulties still blocking me##
      
