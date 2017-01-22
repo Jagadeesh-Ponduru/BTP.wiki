@@ -10,9 +10,9 @@
 * [Advice on writing papers?](http://taoxie.cs.illinois.edu/publications/writepapers.pdf)
 
 ##Next week goals##
-  I will be focusing on these below things.
+  ####I will be focusing on these below things.####
     
-    * Identifying research problems(_ I am keeping this as a long term goal as well _.)
+    * Identifying research problems _I am keeping this as a long term goal as well._
     * Identifying product based problems(_Which can lead to a good product as well._)
 ##Difficulties still blocking me##
      
