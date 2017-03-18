@@ -13,7 +13,7 @@
 
 1. got to know unity but not fairly well in creating virtual content.
 2. problem is i have to install windows on my machine because unity does not support ubuntu(my machine).
-3. so i installed recently.
+3. so i installed recently so that's why journey is going a bit late.
 
 ### things i have to do in next weeks
 
