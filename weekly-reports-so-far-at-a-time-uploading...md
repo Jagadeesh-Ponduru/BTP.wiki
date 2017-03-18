@@ -1,6 +1,6 @@
  ### work done so far related to my clarity on what i am going to develop..
 
-  1.project decided.
+1. project decided.
 2.project is virtual reality for enhancing or making reading experience better.
 3.how can we make reading experience better! by using virtual reality..
 4.first of all many critical factors affecting traditional reading experiences are retention,wanted to read it alone,like isolation.
